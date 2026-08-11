@@ -1,0 +1,156 @@
+.hero {
+  position: relative;
+  width: 100vw;
+  height: 100vh;
+  background-image: url("https://images.unsplash.com/photo-1487958449943-2429e8be8625?q=80&w=1974&auto=format&fit=crop");
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+  font-family: "Poppins", sans-serif;
+}
+
+.hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(20, 20, 20, 0.5);
+  z-index: 1;
+}
+
+/* Full-height sidebar, slightly narrower than the logo box (168px) */
+.hero-sidebar {
+  position: absolute;
+  top: 0;
+  left: 0;
+  bottom: 0;
+  width: 130px;
+  background-color: #1c1c1c;
+  z-index: 15;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  align-items: center;
+}
+
+.sidebar-icons {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 22px;
+  padding-bottom: 40px;
+}
+
+.sidebar-icons a {
+  color: #ffffff;
+  display: flex;
+  transition: color 0.25s ease;
+}
+
+.sidebar-icons a:hover {
+  color: #c9a24b;
+}
+
+.sidebar-icons svg {
+  width: 20px;
+  height: 20px;
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+  max-width: 750px;
+  margin-left: auto;
+  margin-right: 8%;
+  padding-left: 130px;
+  color: #ffffff;
+  text-align: left;
+}
+
+.hero-title {
+  font-size: 44px;
+  font-weight: 500;
+  letter-spacing: 8px;
+  line-height: 1.4;
+  text-transform: uppercase;
+  margin-bottom: 24px;
+}
+
+.hero-text {
+  font-size: 14px;
+  line-height: 1.8;
+  color: #e0e0e0;
+  max-width: 420px;
+  margin-bottom: 34px;
+  letter-spacing: 0.3px;
+}
+
+.hero-btn {
+  background: transparent;
+  border: 1px solid #ffffff;
+  color: #ffffff;
+  padding: 14px 32px;
+  font-size: 12px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.hero-btn:hover {
+  background: #ffffff;
+  color: #1c1c1c;
+}
+
+@media (max-width: 1200px) {
+  .hero-title {
+    font-size: 36px;
+    letter-spacing: 5px;
+  }
+}
+
+@media (max-width: 900px) {
+  .hero-sidebar {
+    width: 90px;
+  }
+  .hero-content {
+    padding-left: 90px;
+    margin-right: 6%;
+    max-width: 500px;
+  }
+  .hero-title {
+    font-size: 28px;
+    letter-spacing: 3px;
+  }
+}
+
+@media (max-width: 600px) {
+  .hero {
+    align-items: flex-end;
+    padding-bottom: 60px;
+  }
+  .hero-sidebar {
+    width: 60px;
+  }
+  .sidebar-icons {
+    gap: 16px;
+    padding-bottom: 24px;
+  }
+  .sidebar-icons svg {
+    width: 16px;
+    height: 16px;
+  }
+  .hero-content {
+    padding-left: 70px;
+    padding-right: 20px;
+    margin-right: 0;
+    max-width: 100%;
+  }
+  .hero-title {
+    font-size: 22px;
+    letter-spacing: 2px;
+  }
+  .hero-text {
+    max-width: 100%;
+  }
+}
